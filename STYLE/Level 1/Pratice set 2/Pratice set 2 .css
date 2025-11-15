@@ -1,0 +1,22 @@
+/* pratice set 2*/
+
+   /* Question 1*/
+
+h1{
+  text-align: center;
+  text-transform: capitalize;
+}   
+
+   /* Question 2*/
+h2{
+  font-family: times new roman;
+}  
+
+  /* Question 3*/
+
+#outer{
+  font-size: 25px;
+}  
+#inner{
+  font-size: 10px;
+}

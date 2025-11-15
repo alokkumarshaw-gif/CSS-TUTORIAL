@@ -1,0 +1,31 @@
+/* level 4.2 */
+
+div{
+  height: 100px;
+  width: 100px;
+  background-color: pink;
+}
+
+@media (width : 600px) {
+  div {
+    background-color: red;
+  }
+}
+
+@media  (min-width: 700px) {
+  div{ 
+    background-color: green;
+  } 
+}
+
+@media  (max-width: 1000px) {
+  div{ 
+    background-color: yellow;
+  } 
+}
+
+@media  (min-width: 10px) and (max-width: 599px) {
+  div{ 
+    background-color: blue;
+  } 
+}

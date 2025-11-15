@@ -1,0 +1,29 @@
+/* level 2.2 */
+
+  div{
+    height: 100px;
+    width: 100px;
+    margin: 25px;
+    padding: 25px;
+    display: inline-block;
+  }
+  #one{
+    background-color: blue;
+  }
+  #two{
+    background-color: green ;
+    visibility: hidden;
+  }
+#three{
+    background-color: red;
+  }
+ div{
+    height: 200px;
+    width: 200px;
+    margin: 25px;
+    padding:25px;
+    background-color: rgba(255, 0, 0, 0.1);
+    display: inline-block;
+    color: rgba(255, 00, 00, .5);
+  }
+  

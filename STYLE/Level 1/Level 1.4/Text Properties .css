@@ -1,0 +1,28 @@
+/* level 1.4*/
+p{
+  text-align: center;
+  text-decoration: red wavy underline;
+  line-height: 20px;
+  text-transform: capitalize;
+}
+#one{
+  font-weight: normal;
+  font-family: arial;
+}
+#two {
+  font-weight: 200;
+  font-family: 'Times New Roman', Times, serif;
+}
+#three {
+  font-weight: bolder;
+  font-family: sans-serif;
+}
+#four {
+  font-weight: lighter;
+}
+#size1{
+  font-size: 20px;
+}
+#size2{
+  font-size: 1px;
+}
